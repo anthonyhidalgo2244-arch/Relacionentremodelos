@@ -1,0 +1,8 @@
+package com.jr.arenagg.repository;
+
+import com.jr.arenagg.model.Equipo;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface EquipoRepository extends JpaRepository<Equipo, Integer> {
+
+}
